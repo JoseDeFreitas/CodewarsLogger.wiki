@@ -6,7 +6,7 @@ If you want to change the main folder or the name of the index file, just go to 
 
 The `.github` folder can be deleted, because it's not useful for you to have it (it contains issue templates and a `FUNDING.yml` file).
 
-The folder of the program (`CodewarsGitHubLogger`) may bother you. If so, you just need to append the line `/CodewarsGitHubLogger` to the `.gitignore` file. With this, GitHub will hide this folder and only show it in your local copy of the repository. As the program is intended to run locally, there's no issue with this.
+The folder of the program (`CodewarsGitHubLogger`) may bother you. If so, you just need to append the line `/CodewarsGitHubLogger` to the `.gitignore` file. With this, GitHub will hide this folder and only show it in your local copy of the repository. As the program is intended to run locally, there's no issue with this. If you're having problems with this, [this Stack Overflow answer](https://stackoverflow.com/a/25436481) may be useful.
 
 Alternatively, and if you want to keep the folder of the program visible, you can create a file in the root directory called `.gitattributes`. In that file, add the following line: `CodewarsGitHubLogger/** linguist-vendored`. What this file does is simple: treats the whole `CodewarsGitHubLogger` folder as “invisible”; that is, the C# code statistics won't show up in the repository “Languages” section, but the folder will be seen by Git and showed up by GitHub.
 

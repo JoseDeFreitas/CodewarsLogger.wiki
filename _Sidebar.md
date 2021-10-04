@@ -1,11 +1,11 @@
-- ### [Home](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki)
-- ### [Privacy](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Privacy)
-  - ### [Your credentials](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Privacy#your-credentials)
-  - ### [Codewars and GitHub](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Privacy#codewars-and-github)
-- ### [Failures](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Failures)
-  - ### [“Filename too long” when running git add](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Failures#filename-too-long-when-running-git-add)
-  - ### [“LF will be replaced with CRLF” warning](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Failures#lf-will-be-replaced-with-crlf-warning)
-- ### [Customisation](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Customisation)
-  - ### [Repository](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Customisation#repository)
-  - ### [Program](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Customisation#program)
-- ### [Examples](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Examples)
+- **[Home](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki)**
+- **[Privacy](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Privacy)**
+  - [Your credentials](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Privacy#your-credentials)
+  - [Codewars and GitHub](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Privacy#codewars-and-github)
+- **[Failures](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Failures)**
+  - [“Filename too long” when running git add](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Failures#filename-too-long-when-running-git-add)
+  - [“LF will be replaced with CRLF” warning](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Failures#lf-will-be-replaced-with-crlf-warning)
+- **[Customisation](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Customisation)**
+  - [Repository](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Customisation#repository)
+  - [Program](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Customisation#program)
+- **[Examples](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Examples)**

@@ -14,4 +14,4 @@ To force Git not to change the line endings, run this command: `git config --glo
 
 If you just want to hide the warnings (that may bother you, especially if you're adding a lot of files), run the command `git config --global core.safecrlf false` (this doesn't change the function, just hides the warnings).
 
-For a detailed explanation, read this [Stack Overflow answer](https://stackoverflow.com/a/20653073).
+For a detailed explanation, read [this Stack Overflow answer](https://stackoverflow.com/a/20653073).

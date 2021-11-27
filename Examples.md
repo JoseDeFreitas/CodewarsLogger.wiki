@@ -72,7 +72,7 @@ After that, just include that field in the strings that define paths (such as th
 string mainFolderPath = $"{alternativeDirectory}/Katas";
 ```
 
-Or use [`Path.Combine`](https://docs.microsoft.com/en-us/dotnet/api/system.io.path.combine?view=net-5.0):
+Or use [`Path.Combine`](https://docs.microsoft.com/en-us/dotnet/api/system.io.path.combine?view=net-5.0) (this is a good option if you don't know how your OS handles system paths, because this method is relative):
 
 ```cs
 string mainFolderPath = Path.Combine(alternativeDirectory, "Katas");

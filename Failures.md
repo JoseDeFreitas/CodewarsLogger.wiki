@@ -1,6 +1,10 @@
+## "Expected browser binary location, but unable to find binary in default location"
+
+When you have installed the Firefox browser in an unusual directory (that is, not the default directory) or when you don't have Firefox installed, this error message will show up. If you don't have Firefox installed, do it; if it's already installed, you need to change the code of the program (by downloading it and changing it by yourself) so it can detect where is the Firefox driver. You can read [this StackOverflow answer](https://stackoverflow.com/questions/65318382/expected-browser-binary-location-but-unable-to-find-binary-in-default-location) for more information.
+
 ## “Filename too long” when running `git add`
 
-This problem happens only to Windows users. What happens is that Git in Windows has a limit of 260 characters, whereas Git by itself has a limit of 4096 characters. To fix this problem you need to run this command: `git config --global core.longpaths true`.
+This problem happens only to Windows users. What happens is that Git on Windows has a limit of 260 characters, whereas Git by itself has a limit of 4096 characters. To fix this problem, you need to run this command: `git config --global core.longpaths true`.
 
 Starting in Windows 10 version 1607, there are no limitations, but you need to configure your system manually to adapt to this behaviour. The way you do it is through a registry key, in the path `HKLM\SYSTEM\CurrentControlSet\Control\FileSystem`. Change the value of the key `LongPathsEnabled` from `0` to `1`.
 

@@ -3,6 +3,7 @@
   - [Your credentials](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Privacy#your-credentials)
   - [Codewars and GitHub](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Privacy#codewars-and-github)
 - **[Failures](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Failures)**
+  - [“Expected browser binary location, but unable to find binary in default location”](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Failures#expected-browser-binary-location-but-unable-to-find-binary-in-default-location)
   - [“Filename too long” when running git add](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Failures#filename-too-long-when-running-git-add)
   - [“LF will be replaced with CRLF” warning](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Failures#lf-will-be-replaced-with-crlf-warning)
 - **[Customisation](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Customisation)**

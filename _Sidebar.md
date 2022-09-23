@@ -9,6 +9,3 @@
 - **[Customisation](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Customisation)**
   - [Repository](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Customisation#repository)
   - [Program](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Customisation#program)
-- **[Examples](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Examples)**
-  - [Use Codewars credentials instead of GitHub's](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Examples#use-codewars-credentials-instead-of-githubs)
-  - [Create all files in a different directory](https://github.com/JoseDeFreitas/CodewarsGitHubLogger/wiki/Examples#create-all-files-in-a-different-directory)

@@ -1,6 +1,6 @@
 ## “Expected browser binary location, but unable to find binary in default location”
 
-When you have installed the Firefox browser in an unusual directory (that is, not the default directory) or when you don't have Firefox installed, this error message will show up. If you don't have Firefox installed, do it; if it's already installed, you need to change the code of the program (by downloading it and changing it by yourself) so it can detect where is the Firefox driver. You can read [this StackOverflow answer](https://stackoverflow.com/questions/65318382/expected-browser-binary-location-but-unable-to-find-binary-in-default-location) for more information.
+When you have installed the Firefox browser in an unusual directory (that is, not the default directory) or when you don't have Firefox installed, this error message will show up. If you don't have Firefox installed, do it; if it's already installed, you need to change the code of the program (by downloading it and changing it by yourself) so it can detect where is the Firefox driver. You can read [this StackOverflow answer](https://stackoverflow.com/a/65322308/13414692) for more information.
 
 ## “Filename too long” when running `git add`
 

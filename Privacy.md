@@ -1,6 +1,6 @@
 ## Why not use the API
 
-The driver is a program that navigates to the Codewars website and fills the required fields with your data to be able to get all the katas. However, you probably wondered: “Why don't just use the API to access the katas I've completed without the necessity of using a driver?” Because, at the moment, Codewars doesn't provide an access token (although they include one in the configuration page of your account) to access the API. This is why such an “obnoxious” process must be made to access the website content. The version of the [Codewars API](https://dev.codewars.com/) is 1. If they launch a new version with this implementation, another method could be used, reducing the code and being able to make a full refactor of the program.
+The driver is a program that navigates to the Codewars website and fills the required fields with your data to be able to get all the katas. However, you probably wondered: “Why don't just use the API to access the katas I've completed without the necessity of using a driver?” Well, that's because, at the moment, Codewars doesn't provide an access token (although they include one in the configuration page of your account) to access the API. This is why such an “obnoxious” process must be made to access the website content. The version of the [Codewars API](https://dev.codewars.com/) is 1. If they launch a new version with this implementation, another method could be used, reducing the code and being able to make a full refactor of the program.
 
 ## Your credentials
 

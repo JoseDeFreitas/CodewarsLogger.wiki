@@ -4,4 +4,4 @@ When you have the Firefox browser installed in an unusual directory (that is, no
 
 ## "Response status code does not indicate success: 429 (Too Many Requests)"
 
-As the title implies, the server can't handle too many requests in a short period of time. There's no easy fix for this.
+As the title implies, the server can't handle too many requests in a short period of time. If you get this error, wait some time until you try to run the program again.
